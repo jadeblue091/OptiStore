@@ -3,3 +3,8 @@ build/
 dist/
 __pycache__/
 *.spec
+# Local PS4 catalog DB (seeded by ps4_db.py from export_with_covers.json + games.json)
+ps4.db
+ps4.db-journal
+ps4.db-wal
+ps4.db-shm
